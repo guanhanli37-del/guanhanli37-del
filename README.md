@@ -6,7 +6,7 @@
 |-----|-----|
 | [ai-tools-network-guide](https://github.com/guanhanli37-del/ai-tools-network-guide) | ChatGPT / Claude / Gemini / Cursor / Claude Code / Codex 的连接设置与常见报错排查：地区提示、终端代理、429、MCP、分流规则 |
 | [clash-singbox-config-tips](https://github.com/guanhanli37-del/clash-singbox-config-tips) | Clash Verge Rev / FlClash / sing-box / v2rayN / 小火箭：订阅导入、TUN、规则覆写、故障速查 |
-| [cloud-dev-environment-guide](https://github.com/guanhanli37-del/cloud-dev-environment-guide) | Claude Code / Codex 远程开发环境：固定 IP 云端开发电脑、tmux 长任务、Codespaces 对比 |
+| [cloud-dev-environment-guide](https://github.com/guanhanli37-del/cloud-dev-environment-guide) | 浏览器打开即用的 Windows 远程电脑（预装 VS Code / Cursor / Claude Code / Codex）：AI 编程工作流、通用技巧、Codespaces 对比 |
 
 （Claude、Claude Code：Claude 账号需自备，限 Anthropic 支持的国家/地区使用。）
 
